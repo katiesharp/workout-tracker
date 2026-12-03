@@ -6,23 +6,28 @@ Simple, personalized workout tracker pages. Check off exercises as you go — pr
 
 Live at **https://katiesharp.github.io/workout-tracker/** — a landing page linking to each person's tracker:
 
-- **Katie** — https://katiesharp.github.io/workout-tracker/katie/ — Hiking Strength Program
+- **Katie** — https://katiesharp.github.io/workout-tracker/katie/ — Muscle Program
 - **Elyse** — https://katiesharp.github.io/workout-tracker/elyse/ — personalized program coming soon (placeholder for now)
 
 Each page keeps its own history under its own localStorage key, so they never collide even on the same device.
 
 ## Katie's program
 
-Two ~50–60 minute sessions per week:
+Heavy, low-rep muscle building. Two ~35–40 minute gym days per week, plus an easy walk on off days. Everything is seated or supported, with no hip hinging and little standing, so it's easy to start on low-motivation days.
 
-- **Day 1 — Strength + Climbing:** Leg Press, Dumbbell Step-Ups, Single-Leg Elevated Hip Thrust + Band, Step-Downs, Hip Abduction Machine, 15 min Incline Treadmill
-- **Day 2 — Strength + Endurance:** Leg Press, Step-Downs, Dumbbell Step-Ups, Single-Leg Elevated Hip Thrust + Band, Seated Leg Curl, 15 min Incline Treadmill
+- **Day A — Legs + Arms:** Leg Press (4 × 6–8), Seated Leg Curl, Biceps Curl Machine, Triceps Extension / Dip Machine (3 × 6–8), Ab Crunch Machine (3 × 8–10)
+- **Day B — Upper + Arms:** Seated Chest Press (4 × 6–8), Chest-Supported Row / Lat Pulldown, Biceps Curl Machine (3 × 6–8), Lateral Raise Machine, Ab Crunch Machine (3 × 8–10)
+- **Walk:** an easy off-day walk, logged in minutes
+
+Warm up with 1–2 light sets, rest 2–3 minutes between heavy sets, and add weight once you hit the top of the rep range on every set.
+
+The earlier hiking program (Day 1 Climbing / Day 2 Endurance) is retired from the tabs but kept in the code, marked `archived: true`, so its history still shows.
 
 Tap any exercise name to expand its description and progression tips.
 
 ## Adding or editing a program
 
-Each person's page is a self-contained `index.html` in their folder. Edit the `WORKOUTS` object near the top of the `<script>` block — each day has a `label` and a list of exercises with `name`, `scheme`, and `desc`.
+Each person's page is a self-contained `index.html` in their folder. Edit the `WORKOUTS` object near the top of the `<script>` block — each day has a `label`, a short `tab` name, and a list of exercises with `name`, `scheme`, and `desc`. Mark a day `archived: true` to hide its tab while keeping its history.
 
 To add a new person: copy an existing folder (e.g. `elyse/`), update the name in the page title/header/manifest, change `STORAGE_KEY` to something unique (e.g. `workout-log-sam-v1`), and add a link on the root `index.html`.
 
