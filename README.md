@@ -24,11 +24,11 @@ Two ~50–60 minute sessions per week:
 
 Heavy, low-rep muscle building. Two ~35–40 minute gym days per week, plus an easy walk on off days. Everything is seated or supported, with no hip hinging and little standing, so it's easy to start on low-motivation days.
 
-- **Day A — Legs + Arms:** Leg Press (4 × 6–8), Seated Leg Curl, Biceps Curl Machine, Triceps Extension / Dip Machine (3 × 6–8), Ab Crunch Machine (3 × 8–10)
-- **Day B — Upper + Arms:** Seated Chest Press (4 × 6–8), Chest-Supported Row / Lat Pulldown, Biceps Curl Machine (3 × 6–8), Lateral Raise Machine, Ab Crunch Machine (3 × 8–10)
+- **Day A — Legs + Arms:** Leg Press (4 × 6–8), Seated Leg Curl (3 × 6–8), Biceps Curl Machine, Triceps Extension / Dip Machine (3 × 8–12), Ab Crunch Machine (3 × 8–10)
+- **Day B — Upper + Arms:** Seated Chest Press, Lat Pulldown (4 × 6–8), Biceps Curl Machine (3 × 8–12), Lateral Raise Machine, Ab Crunch Machine (3 × 8–10)
 - **Walk:** an easy off-day walk, logged in minutes
 
-Warm up with 1–2 light sets, rest 2–3 minutes between heavy sets, and add weight once you hit the top of the rep range on every set.
+Warm up with 1–2 light sets, rest 2–3 minutes between heavy sets, and add weight once you hit the top of the rep range on every set. Arm isolation work stays at 8–12 reps to go easy on the elbows. A collapsible tips card on the page covers stretching and avoiding elbow and wrist pain.
 
 It has its own saved history, separate from the hiking page.
 

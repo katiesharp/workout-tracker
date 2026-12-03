@@ -247,6 +247,20 @@
   }
   .complete-banner.show { display: block; }
 
+  details.tips {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+  details.tips summary { font-weight: 600; cursor: pointer; color: var(--accent); }
+  details.tips h3 { font-size: 0.9rem; margin: 0.9rem 0 0.3rem; }
+  details.tips ul { padding-left: 1.2rem; }
+  details.tips li { margin-bottom: 0.3rem; }
+  details.tips p { color: var(--muted); margin-top: 0.3rem; }
   h2.history-title {
     font-size: 1rem;
     margin: 2rem 0 0.75rem;
@@ -337,6 +351,38 @@
 
 <div class="day-tabs" id="day-tabs"></div>
 
+<details class="tips">
+  <summary>💡 Tips: stretching + protecting your elbows and wrists</summary>
+
+  <h3>Before you lift</h3>
+  <ul>
+    <li>Skip long static stretches before heavy sets; they can sap strength. Instead, do 3–5 minutes of easy movement: arm circles, shoulder rolls, and wrist circles in both directions.</li>
+    <li>Do the warm-up sets on each machine. Tendons need them even more than muscles.</li>
+  </ul>
+
+  <h3>After you lift (5 minutes, hold each 20–30 seconds, no bouncing)</h3>
+  <ul>
+    <li><b>Wrist flexors:</b> arm straight out, palm up; gently pull your fingers down and back with the other hand.</li>
+    <li><b>Wrist extensors:</b> arm straight out, palm down; gently bend your wrist down with the other hand.</li>
+    <li><b>Chest:</b> forearm on a doorframe or upright at shoulder height; turn your body gently away.</li>
+    <li><b>Lats:</b> hold an upright with one hand at head height and sink your hips back slightly, keeping your back straight, until you feel a stretch along your side.</li>
+    <li><b>Triceps:</b> reach one hand down your back and gently push that elbow with your other hand.</li>
+    <li><b>Hips and back (lying down, no hinging):</b> hug one knee to your chest; then a figure-4 stretch (ankle over the opposite knee, pull that leg in).</li>
+    <li><b>Hamstrings:</b> lying on your back, raise one straight leg with a towel or strap around your foot. Skip standing toe-touches, which load your lower back.</li>
+  </ul>
+
+  <h3>Elbow and wrist pain</h3>
+  <ul>
+    <li><b>Wrists straight</b> on every exercise: knuckles in line with your forearm, not bent back.</li>
+    <li><b>Grip firm, not crushing.</b> A death grip strains the forearm tendons at your elbow.</li>
+    <li><b>Use neutral (palms-facing) handles</b> whenever a machine offers them.</li>
+    <li><b>Line your elbows up with the machine's pivot</b> by adjusting the seat, especially on biceps and triceps machines.</li>
+    <li><b>Don't slam into lockout</b> or let the weight yank your arms straight; control both ends of every rep.</li>
+    <li><b>Add weight in the smallest step the machine allows.</b> Muscles get stronger faster than tendons do.</li>
+    <li><b>Burn is fine, sharp joint pain isn't.</b> If an elbow or wrist hurts during a set, lighten the weight, adjust the setup, or swap the exercise for today. Don't push through it.</li>
+  </ul>
+</details>
+
 <div class="progress">
   <span id="progress-text"></span>
   <div class="bar"><div class="fill" id="progress-fill"></div></div>
@@ -374,10 +420,10 @@ const WORKOUTS = {
         desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Push the platform away with both legs and lower it under control. Keep your lower back and hips flat on the pad — stop the descent before your tailbone starts to curl up off the seat. Don't lock your knees at the top. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
       { name: "Seated Leg Curl", scheme: "3 × 6–8", est: 7, sets: 3, repsMin: 6, repsMax: 8,
         desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Sit in the machine and pull the pad down/back with your hamstrings, then return slowly. Balances the leg press so the backs of your legs grow too — no hip hinge needed. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
-      { name: "Biceps Curl Machine", scheme: "3 × 6–8", est: 7, sets: 3, repsMin: 6, repsMax: 8,
-        desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Seated preacher-style curl: upper arms flat on the pad, curl the handles up and lower them slowly (take 2–3 seconds on the way down). The pad stops you from swinging or leaning back. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
-      { name: "Triceps Extension / Dip Machine", scheme: "3 × 6–8", est: 7, sets: 3, repsMin: 6, repsMax: 8,
-        desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Use whichever seated triceps machine your gym has. Keep your elbows in and straighten your arms fully, then return slowly. Triceps are about ⅔ of your upper arm, so this is a big one for arm size. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
+      { name: "Biceps Curl Machine", scheme: "3 × 8–12", est: 7, sets: 3, repsMin: 8, repsMax: 12,
+        desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Seated preacher-style curl: adjust the seat so your elbows line up with the machine's pivot point, with your upper arms flat on the pad. Curl the handles up, then lower slowly (2–3 seconds on the way down) and stop just short of locking your elbows at the bottom. Keep your wrists straight and your grip firm but not white-knuckled. If the straight bar bothers your wrists, use angled handles or one arm at a time. Pick a weight where the last 1–2 reps are a real struggle. 8–12 reps grows arms just as well as heavier sets and is much easier on your elbows. Rest about 2 minutes. When you get 12 on every set, add the smallest weight jump the machine allows." },
+      { name: "Triceps Extension / Dip Machine", scheme: "3 × 8–12", est: 7, sets: 3, repsMin: 8, repsMax: 12,
+        desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Use whichever seated triceps machine your gym has, with neutral (palms-facing) handles if it has them. Keep your elbows tucked and pointing back, not flared out, and your wrists straight. Straighten your arms, then return slowly and don't let the weight yank your elbows into a deep bend. Triceps are about ⅔ of your upper arm, so this is a big one for arm size. Pick a weight where the last 1–2 reps are a real struggle. 8–12 reps grows arms just as well as heavier sets and is much easier on your elbows. Rest about 2 minutes. When you get 12 on every set, add the smallest weight jump the machine allows." },
       { name: "Ab Crunch Machine", scheme: "3 × 8–10", est: 6, sets: 3, repsMin: 8, repsMax: 10,
         desc: "Curl your ribs toward your hips. Think about shortening your stomach, not yanking with your arms or hip flexors. Go slow on the way back. Heavy-ish, but keep it smooth; if it bothers your hips or back, go lighter or skip it." },
     ],
@@ -387,13 +433,13 @@ const WORKOUTS = {
     tab: "Day B",
     exercises: [
       { name: "Seated Chest Press", scheme: "4 × 6–8", est: 11, sets: 4, repsMin: 6, repsMax: 8,
-        desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Sit with your back flat on the pad and press the handles forward until your arms are straight, then lower slowly until you feel a stretch across your chest. Heavy pressing is one of the best builders of triceps size. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
-      { name: "Chest-Supported Row / Lat Pulldown", scheme: "3 × 6–8", est: 7, sets: 3, repsMin: 6, repsMax: 8,
-        desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Row: chest on the pad, pull the handles toward your ribs and squeeze your shoulder blades together. Pulldown: sit with your thighs locked under the pad and pull the bar to your upper chest. Either way your lower back stays out of it. A wider back makes your arms look bigger, and your biceps work hard here too. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
+        desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Sit with your back flat on the pad and press the handles forward until your arms are straight, then lower slowly until you feel a stretch across your chest. Let the handles sit at the base of your palm, over your forearm bones, with your wrists straight, not bent back. Use the neutral (palms-facing) handles if the machine has them. Heavy pressing is one of the best builders of triceps size. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
+      { name: "Lat Pulldown", scheme: "4 × 6–8", est: 11, sets: 4, repsMin: 6, repsMax: 8,
+        desc: "Warm up first: 1–2 light sets (about half weight × 8, then three-quarters × 4) before your working sets. Sit with your thighs locked under the pad so your lower back doesn't have to hold you. Sit tall with a slight lean back (about 10–15°) and keep that angle. Don't rock back to move the weight. Pull the bar to your upper chest, never behind your neck, leading with your elbows (think 'elbows to back pockets'). Control it on the way up and get a full stretch at the top. A neutral-grip or slightly wide handle is easiest on your elbows and wrists. A wider back makes your arms look bigger, and your biceps work hard here too. Pulldown taken? Use the assisted pull-up machine (kneeling) instead. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
       { name: "Lateral Raise Machine", scheme: "3 × 8–10", est: 6, sets: 3, repsMin: 8, repsMax: 10,
         desc: "Sit with the pads on the outside of your upper arms and raise your elbows out to shoulder height, then lower slowly. Rounder shoulders make your arms look bigger. Keep it a bit lighter than the other lifts; going too heavy here just moves the work to your neck. No machine? Use a seated shoulder press instead." },
-      { name: "Biceps Curl Machine", scheme: "3 × 6–8", est: 7, sets: 3, repsMin: 6, repsMax: 8,
-        desc: "Same as Day A. You're already warm from rowing, so one quick light set is enough. Pick a weight where you finish each set with only 1–2 good reps left. Rest 2–3 minutes between sets. When you get the top of the rep range on every set, add weight next time." },
+      { name: "Biceps Curl Machine", scheme: "3 × 8–12", est: 7, sets: 3, repsMin: 8, repsMax: 12,
+        desc: "Same as Day A: elbows lined up with the pivot, wrists straight, don't lock out at the bottom. You're already warm from pulldowns, so one quick light set is enough. Pick a weight where the last 1–2 reps are a real struggle. 8–12 reps grows arms just as well as heavier sets and is much easier on your elbows. Rest about 2 minutes. When you get 12 on every set, add the smallest weight jump the machine allows." },
       { name: "Ab Crunch Machine", scheme: "3 × 8–10", est: 6, sets: 3, repsMin: 8, repsMax: 10,
         desc: "Same as Day A. Curl your ribs toward your hips, slow on the way back." },
     ],
